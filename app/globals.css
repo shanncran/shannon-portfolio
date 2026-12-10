@@ -73,6 +73,7 @@ a { color: inherit; }
 .capstone-specs div { display: flex; flex-direction: column; gap: .7rem; border-top: 1px solid var(--line); padding-top: .8rem; }
 .capstone-specs span { color: var(--purple); font: .58rem var(--mono); text-transform: uppercase; }
 .capstone-specs b { color: var(--paper); font: 500 .76rem/1.4 var(--mono); }
+.capstone-actions { margin-top: 2rem; }
 
 .featured-section { padding-top: 7rem; padding-bottom: 7rem; background: var(--panel); }
 .section-heading { display: flex; align-items: center; justify-content: space-between; }

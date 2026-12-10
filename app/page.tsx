@@ -123,6 +123,11 @@ export default function Home() {
               <div><span>02 / Computing</span><b>Raspberry Pi · Python</b></div>
               <div><span>03 / Estimated pose</span><b>x · y · heading</b></div>
             </div>
+            <div className="capstone-actions">
+              <a className="button" href="/robotics-capstone.pdf" download="robotics_capstone.pdf">
+                Download capstone <span>↓</span>
+              </a>
+            </div>
           </div>
         </div>
       </section>
