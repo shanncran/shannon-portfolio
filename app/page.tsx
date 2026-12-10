@@ -125,7 +125,7 @@ export default function Home() {
             </div>
             <div className="capstone-actions">
               <a className="button" href="/robotics-capstone.pdf" download="robotics_capstone.pdf">
-                Download capstone <span>↓</span>
+                Download capstone overview <span>↓</span>
               </a>
             </div>
           </div>
